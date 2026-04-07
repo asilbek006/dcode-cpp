@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCODE C++ - C++ Dasturlash O'quv Platformasi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+    <meta name="theme-color" content="#00599C">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="DCODE C++">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DCODE <span class="cpp-tag">C++</span></span>
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">🏠 Bosh sahifa</a></li>
+                <li><a href="#about">ℹ️ C++ haqida</a></li>
+                <li><a href="#lessons">📚 Darslar</a></li>
+                <li><a href="#examples">💻 Kodlar</a></li>
+                <li><a href="#practice">✏️ Mashqlar</a></li>
+                <li><a href="#quiz">❓ Test</a></li>
+                <li><a href="#contact">📞 Bog'lanish</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()" aria-label="Theme toggle">
+                🌙
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Home Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">🎓 Bepul o'quv platformasi</div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">DCODE C++</span>
+                    <br> bilan dasturlashni o'rganing
+                </h1>
+                <p class="hero-subtitle">
+                    🤩 Noldan boshlab professional darajagacha! C++ tilini oson va tushunarli tilda o'rganing.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#lessons" class="btn btn-primary">🚀 Hozir boshlang</a>
+                    <a href="#about" class="btn btn-secondary">Ko'proq bilish</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">22+</span>
+                        <span class="stat-label">Mavzular</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Kod misollar</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Mashqlar</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-preview">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-title">main.cpp</span>
+                    </div>
+                    <pre><code><span class="keyword">#include</span> <span class="string">&lt;iostream&gt;</span>
+<span class="keyword">using</span> <span class="keyword">namespace</span> std;
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    cout << <span class="string">"Salom, DCODE C++!"</span> << endl;
+    <span class="keyword">return</span> 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <h2>ℹ️ C++ haqida qisqacha</h2>
+                <p>Nima uchun C++ ni o'rganish kerak?</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">⚡</div>
+                    <h3>Tezkor</h3>
+                    <p>C++ eng tezkor dasturlash tillaridan biri. Operatsion tizimlar, o'yinlar va yuqori talabli dasturlar uchun ishlatiladi.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎮</div>
+                    <h3>Keng qo'llanilish</h3>
+                    <p>Game development, embedded systems, desktop ilovalar, server dasturlar va ko'plab boshqa sohalarda ishlatiladi.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🧠</div>
+                    <h3>OOP qo'llab-quvvatlaydi</h3>
+                    <p>Object-Oriented Programming (OOP) ni to'liq qo'llab-quvvatlaydi. Bu katta loyihalar uchun juda muhim.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">📦</div>
+                    <h3>STL kutubxonasi</h3>
+                    <p>Standard Template Library (STL) bilan birga keladi. Bu sizga tez va samarali ma'lumotlar tuzilmalarini ishlatish imkonini beradi.</p>
+                </div>
+            </div>
+            <div class="about-info">
+                <h3>📝 C++ tarixi</h3>
+                <p>C++ tili 1979-yilda Bjarne Stroustrup tomonidan yaratilgan. U C tilining kengaytmasi bo'lib, "C with Classes" deb boshlangan. Keyinchalik C++ deb o'zgartirilgan va bugungi kunga qadar eng keng ishlatiladigan tillardan biri bo'lib kelmoqda.</p>
+            </div>
+        </section>
+
+        <!-- Lessons Section -->
+        <section id="lessons" class="lessons-section">
+            <div class="section-header">
+                <h2>📚 C++ Darslar</h2>
+                <p>Noldan boshlab to'liq o'quv yo'li</p>
+            </div>
+            <div class="lessons-nav">
+                <button class="lesson-tab active" onclick="showLesson('intro')">1️⃣ Kirish</button>
+                <button class="lesson-tab" onclick="showLesson('variables')">2️⃣ O'zgaruvchilar</button>
+                <button class="lesson-tab" onclick="showLesson('datatypes')">3️⃣ Ma'lumot turlari</button>
+                <button class="lesson-tab" onclick="showLesson('io')">4️⃣ Kirish/Chiqish</button>
+                <button class="lesson-tab" onclick="showLesson('operators')">5️⃣ Operatorlar</button>
+                <button class="lesson-tab" onclick="showLesson('conditions')">6️⃣ Shart operatorlari</button>
+                <button class="lesson-tab" onclick="showLesson('loops')">7️⃣ Takrorlash</button>
+                <button class="lesson-tab" onclick="showLesson('functions')">8️⃣ Funksiyalar</button>
+                <button class="lesson-tab" onclick="showLesson('arrays')">9️⃣ Massivlar</button>
+                <button class="lesson-tab" onclick="showLesson('strings')">🔟 Stringlar</button>
+                <button class="lesson-tab" onclick="showLesson('pointers')">1️⃣1️⃣ Ko'rsatkichlar</button>
+                <button class="lesson-tab" onclick="showLesson('references')">1️⃣2️⃣ Havolalar</button>
+                <button class="lesson-tab" onclick="showLesson('structures')">1️⃣3️⃣ Strukturalar</button>
+                <button class="lesson-tab" onclick="showLesson('oop')">1️⃣4️⃣ OOP</button>
+                <button class="lesson-tab" onclick="showLesson('constructors')">1️⃣5️⃣ Konstruktorlar</button>
+                <button class="lesson-tab" onclick="showLesson('inheritance')">1️⃣6️⃣ Vorislik</button>
+                <button class="lesson-tab" onclick="showLesson('polymorphism')">1️⃣7️⃣ Polimorfizm</button>
+                <button class="lesson-tab" onclick="showLesson('stl')">1️⃣8️⃣ STL</button>
+                <button class="lesson-tab" onclick="showLesson('files')">1️⃣9️⃣ Fayl boshqaruvi</button>
+                <button class="lesson-tab" onclick="showLesson('templates')">2️⃣0️⃣ Shablonlar</button>
+                <button class="lesson-tab" onclick="showLesson('exceptions')">2️⃣1️⃣ Xatolar</button>
+                <button class="lesson-tab" onclick="showLesson('recursion')">2️⃣2️⃣ Rekursiya</button>
+            </div>
+
+            <!-- 1. Introduction -->
+            <div class="lesson-content active" id="intro">
+                <h3>📌 C++ ga Kirish</h3>
+                <p>C++ - bu yuqori samarali, umumiy maqsadli dasturlash tili. U C tilidan kengaytirilgan bo'lib, obyektga yo'naltirilgan dasturlash (OOP) imkoniyatlarini qo'shadi.</p>
+                
+                <div class="info-box">
+                    <strong>💡 C++ ni o'rganishning foydalari:</strong>
+                    <ul>
+                        <li>Juda tezkor va samarali</li>
+                        <li>Operatsion tizimlar, o'yinlar, browserlar yaratishda ishlatiladi</li>
+                        <li>Barcha zamonaviy tillar uchun asos hisoblanadi</li>
+                        <li>Katta community va ko'p resurslar</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Birinchi dastur - "Salom Dunyo":</div>
+                    <pre><code><span class="comment">// 1-qator: iostream kutubxonasini chaqirish</span>
+<span class="comment">// Bu kutubxona konsolga chiqarish uchun kerak</span>
+<span class="keyword">#include</span> <span class="string">&lt;iostream&gt;</span>
+
+<span class="comment">// 2-qator: std kutubxonasini ishlatish</span>
+<span class="keyword">using</span> <span class="keyword">namespace</span> std;
+
+<span class="comment">// 3-qator: main funksiyasi - dasturning boshlanish nuqtasi</span>
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// 4-qator: ekranga matn chiqarish</span>
+    <span class="comment">// cout - console output, endl - yangi qator</span>
+    cout << <span class="string">"Salom, C++!"</span> << endl;
+    
+    <span class="comment">// 5-qator: dastur muvaffaqiyatli tugaganligini qaytarish</span>
+    <span class="keyword">return</span> <span class="number">0</span>;
+}</code></pre>
+                </div>
+
+                <div class="info-box">
+                    <strong>💡 Kodni ishga tushirish:</strong>
+                    C++ dasturini ishga tushirish uchun compiler kerak. Windows uchun Visual Studio, Linux uchun g++, macOS uchun clang++ ishlatiladi.
+                </div>
+            </div>
+
+            <!-- 2. Variables (already exists, keeping as is) -->
+                <h3>📌 O'zgaruvchilar (Variables)</h3>
+                <p>O'zgaruvchi - bu kompyuter xotirasida ma'lumot saqlash uchun ishlatiladigan nom. C++ da o'zgaruvchilar e'lon qilinadi va turli xil ma'lumot turlarini saqlashi mumkin.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Misol:</div>
+                    <pre><code><span class="comment">// O'zgaruvchilar e'loni</span>
+<span class="keyword">int</span> yosh = <span class="number">25</span>;        <span class="comment">// Butun son</span>
+<span class="keyword">float</span> bal = <span class="number">85.5</span>;      <span class="comment">// O'nlik son</span>
+<span class="keyword">char</span> harf = <span class="string">'A'</span>;       <span class="comment">">Bitta belgi</span>
+<span class="keyword">string</span> ism = <span class="string">"Ali"</span>;    <span class="comment">// Matn</span>
+<span class="keyword">bool</span> active = <span class="keyword">true</span>;      <span class="comment">// Mantiqiy</span>
+
+cout << <span class="string">"Ism: "</span> << ism << endl;
+cout << <span class="string">"Yosh: "</span> << yosh << endl;</code></pre>
+                </div>
+                
+                <div class="info-box">
+                    <strong>💡 Muhim:</strong> C++ da o'zgaruvchi nomi harf, raqam yoki pastki chiziq (_) dan iborat bo'lishi mumkin, lekin raqam bilan boshlanmasligi kerak.
+                </div>
+            </div>
+
+            <div class="lesson-content" id="datatypes">
+                <h3>📌 Ma'lumot turlari (Data Types)</h3>
+                <p>C++ da turli xil ma'lumot turlari mavjud. Har bir tur ma'lumotni turli xil holda saqlaydi.</p>
+                
+                <div class="data-types-grid">
+                    <div class="data-type-card">
+                        <span class="dt-name">int</span>
+                        <span class="dt-desc">Butun son (-32768 dan 32767 gacha)</span>
+                        <span class="dt-example">yosh = 20</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">float</span>
+                        <span class="dt-desc">O'nlik son (aniqroq)</span>
+                        <span class="dt-example">narx = 19.99</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">double</span>
+                        <span class="dt-desc">Katta o'nlik son</span>
+                        <span class="dt-example">pi = 3.14159</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">char</span>
+                        <span class="dt-desc">Bitta belgi</span>
+                        <span class="dt-example">harf = 'B'</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">string</span>
+                        <span class="dt-desc">Matn (belgilar ketma-ketligi)</span>
+                        <span class="dt-example">ism = "Ali"</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">bool</span>
+                        <span class="dt-desc">Mantiqiy (true/false)</span>
+                        <span class="dt-example">ishlaydi = true</span>
+                    </div>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Ma'lumot turlari misoli:</div>
+                    <pre><code><span class="keyword">int</span> a = <span class="number">10</span>;
+<span class="keyword">float</span> b = <span class="number">3.14</span>;
+<span class="keyword">double</span> c = <span class="number">3.14159265</span>;
+<span class="keyword">char</span> d = <span class="string">'X'</span>;
+<span class="keyword">string</span> e = <span class="string">"Salom"</span>;
+<span class="keyword">bool</span> f = <span class="keyword">true</span>;
+
+<span class="comment">// sizeof() - tur hajmini baytda qaytaradi</span>
+cout << <span class="string">"int hajmi: "</span> << sizeof(<span class="keyword">int</span>) << endl;</code></pre>
+                </div>
+            </div>
+
+            <!-- 4. Input/Output -->
+            <div class="lesson-content" id="io">
+                <h3>📌 Kirish va Chiqish (cin, cout)</h3>
+                <p>C++ da ma'lumot kiritish uchun <code>cin</code> (console input), chiqarish uchun <code>cout</code> (console output) ishlatiladi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Ma'lumot kiritish misoli:</div>
+                    <pre><code><span class="comment">// Foydalanuvchidan ism va yosh so'rash</span>
+<span class="keyword">string</span> ism;        <span class="comment">// ism o'zgaruvchisini e'lon qilish</span>
+<span class="keyword">int</span> yosh;          <span class="comment">// yosh o'zgaruvchisini e'lon qilish</span>
+
+<span class="comment">// cout orqali foydalanuvchiga savol ko'rsatish</span>
+cout << <span class="string">"Ismingizni kiriting: "</span>;
+<span class="comment">// cin orqali kiritilgan qiymatni o'zgaruvchiga saqlash</span>
+cin >> ism;
+
+cout << <span class="string">"Yoshingizni kiriting: "</span>;
+cin >> yosh;
+
+<span class="comment">// Natijani chiqarish</span>
+cout << <span class="string">"Salom, "</span> << ism << <span class="string">"! Siz "</span> << yosh << <span class="string">" yoshdasiz."</span> << endl;</code></pre>
+                </div>
+
+                <div class="info-box">
+                    <strong>💡 Eslatma:</strong> <code>cin</code> faqat boshqa joyga bo'sh joy qoldirmasdan matnni o'qish uchun ishlatiladi. Chunki cin bo'sh joyni delimiter (ajratuvchi) deb biladi.
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Bir nechta qiymat kiritish:</div>
+                    <pre><code><span class="keyword">int</span> a, b, c;      <span class="comment">// uchta butun son o'zgaruvchisi</span>
+
+<span class="comment">// bir nechta sonni ketma-ket kiritish mumkin</span>
+cout << <span class="string">"Uchta son kiriting: "</span>;
+cin >> a >> b >> c;
+
+<span class="comment">// Ularning yig'indisini chiqarish</span>
+cout << <span class="string">"Yig'indi: "</span> << a + b + c << endl;</code></pre>
+                </div>
+            </div>
+
+            <!-- 5. Operators -->
+            <div class="lesson-content" id="operators">
+                <h3>📌 Operatorlar</h3>
+                <p>Operatorlar - bu o'zgaruvchilar ustida turli xil amallar bajarish uchun ishlatiladigan maxsus belgilar.</p>
+                
+                <div class="data-types-grid">
+                    <div class="data-type-card">
+                        <span class="dt-name">Arifmetik</span>
+                        <span class="dt-desc">+, -, *, /, %</span>
+                        <span class="dt-example">a + b, a % b</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">Taqqoslash</span>
+                        <span class="dt-desc">==, !=, >, <, >=, <=</span>
+                        <span class="dt-example">a == b</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">Mantiqiy</span>
+                        <span class="dt-desc">&&, ||, !</span>
+                        <span class="dt-example">a && b</span>
+                    </div>
+                    <div class="data-type-card">
+                        <span class="dt-name">Tayinlash</span>
+                        <span class="dt-desc">=, +=, -=, *=, /=</span>
+                        <span class="dt-example">a += 5</span>
+                    </div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Operatorlar misoli:</div>
+                    <pre><code><span class="keyword">int</span> a = <span class="number">10</span>, b = <span class="number">3</span>;
+
+<span class="comment">// Arifmetik operatorlar</span>
+cout << <span class="string">"a + b = "</span> << a + b << endl;    <span class="comment">// 13</span>
+cout << <span class="string">"a - b = "</span> << a - b << endl;    <span class="comment">// 7</span>
+cout << <span class="string">"a * b = "</span> << a * b << endl;    <span class="comment">// 30</span>
+cout << <span class="string">"a / b = "</span> << a / b << endl;    <span class="comment">// 3</span>
+cout << <span class="string">"a % b = "</span> << a % b << endl;    <span class="comment">// 1</span>
+
+<span class="comment">// Oshirish va kamaytirish</span>
+cout << <span class="string">"a++ = "</span> << a++ << endl;       <span class="comment">// 10, keyin 11</span>
+cout << <span class="string">"++a = "</span> << ++a << endl;       <span class="comment">// 12</span></code></pre>
+                </div>
+            </div>
+                <h3>📌 Shart operatorlari (If/Else)</h3>
+                <p>Shart operatorlari yordamida dastur turli shartlarga qarab turli xil amalni bajaradi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">If-Else misoli:</div>
+                    <pre><code><span class="keyword">int</span> ball = <span class="number">85</span>;
+
+<span class="keyword">if</span> (ball >= <span class="number">90</span>) {
+    cout << <span class="string">"A" << endl;</span>
+} <span class="keyword">else if</span> (ball >= <span class="number">80</span>) {
+    cout << <span class="string">"B" << endl;</span>
+} <span class="keyword">else if</span> (ball >= <span class="number">70</span>) {
+    cout << <span class="string">"C" << endl;</span>
+} <span class="keyword">else</span> {
+    cout << <span class="string">"Qoniqarsiz" << endl;</span>
+}
+
+<span class="comment">// Switch operatori</span>
+<span class="keyword">int</span> kuni = <span class="number">1</span>;
+<span class="keyword">switch</span>(kuni) {
+    <span class="keyword">case</span> <span class="number">1</span>: cout << <span class="string">"Dushanba"</span>; <span class="keyword">break</span>;
+    <span class="keyword">case</span> <span class="number">2</span>: cout << <span class="string">"Seshanba"</span>; <span class="keyword">break</span>;
+    <span class="keyword">default</span>: cout << <span class="string">"Noma'lum"</span>;
+}</code></pre>
+                </div>
+                
+                <div class="info-box">
+                    <strong>💡 Eslatma:</strong> Shartlarda quyidagi operatorlar ishlatiladi: <code>==</code> (teng), <code>!=</code> (teng emas), <code>></code> (katta), <code><</code> (kichik), <code>>=</code> (katta yoki teng), <code><=</code> (kichik yoki teng)
+                </div>
+            </div>
+
+            <div class="lesson-content" id="loops">
+                <h3>📌 Takrorlash operatorlari (Loops)</h3>
+                <p>Takrorlash operatorlari bir xil kodni bir necha marta ishga tushirish uchun ishlatiladi.</p>
+                
+                <div class="loops-grid">
+                    <div class="loop-card">
+                        <h4>🔄 For sikli</h4>
+                        <p>Oldindan ma'lum bo'lgan takrorlash soni uchun</p>
+                        <pre><code><span class="keyword">for</span>(int i=<span class="number">0</span>; i<<span class="number">5</span>; i++) {
+    cout << i << endl;
+}</code></pre>
+                    </div>
+                    <div class="loop-card">
+                        <h4>🔄 While sikli</h4>
+                        <p>Shart rost bo'lguncha takrorlaydi</p>
+                        <pre><code><span class="keyword">int</span> i = <span class="number">0</span>;
+<span class="keyword">while</span>(i < <span class="number">5</span>) {
+    cout << i << endl;
+    i++;
+}</code></pre>
+                    </div>
+                    <div class="loop-card">
+                        <h4>🔄 Do-While</h4>
+                        <p>Kamida bir marta ishga tushadi</p>
+                        <pre><code><span class="keyword">int</span> i = <span class="number">0</span>;
+<span class="keyword">do</span> {
+    cout << i << endl;
+    i++;
+} <span class="keyword">while</span>(i < <span class="number">5</span>);</code></pre>
+                    </div>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Ichma-ich sikllar misoli:</div>
+                    <pre><code><span class="comment">// Juft sonlar jadvali</span>
+<span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">1</span>; i<<span class="number">=</span><span class="number">5</span>; i++) {
+    <span class="keyword">for</span>(<span class="keyword">int</span> j=<span class="number">1</span>; j<<span class="number">=</span><span class="number">5</span>; j++) {
+        cout << i*j << <span class="string">"\t"</span>;
+    }
+    cout << endl;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="lesson-content" id="functions">
+                <h3>📌 Funksiyalar (Functions)</h3>
+                <p>Funksiya - bu qayta ishlatiladigan kod bloki. Funksiyalar dasturni kichik qismlarga bo'lishga yordam beradi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Funksiya e'loni va chaqirish:</div>
+                    <pre><code><span class="comment">// Funksiya prototipi</span>
+<span class="keyword">int</span> <span class="function">qosh</span>(<span class="keyword">int</span> a, <span class="keyword">int</span> b);
+
+<span class="comment">// Funksiya ta'rifi</span>
+<span class="keyword">int</span> <span class="function">qosh</span>(<span class="keyword">int</span> a, <span class="keyword">int</span> b) {
+    <span class="keyword">return</span> a + b;
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="keyword">int</span> natija = <span class="function">qosh</span>(<span class="number">5</span>, <span class="number">3</span>);
+    cout << <span class="string">"Natija: "</span> << natija << endl; <span class="comment">// 8</span>
+}</code></pre>
+                </div>
+                
+                <div class="info-box">
+                    <strong>💡 Funksiya turlari:</strong>
+                    <ul>
+                        <li><code>void</code> - hech qanday qiymat qaytarmaydi</li>
+                        <li><code>int</code> - butun son qaytaradi</li>
+                        <li><code>float</code> - o'nlik son qaytaradi</li>
+                        <li><code>string</code> - matn qaytaradi</li>
+                    </ul>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Rekursiv funksiya misoli (faktorial):</div>
+                    <pre><code><span class="keyword">int</span> <span class="function">faktorial</span>(<span class="keyword">int</span> n) {
+    <span class="keyword">if</span> (n <= <span class="number">1</span>) <span class="keyword">return</span> <span class="number">1</span>;
+    <span class="keyword">return</span> n * <span class="function">faktorial</span>(n - <span class="number">1</span>);
+}
+
+<span class="comment">// 5! = 120</span></code></pre>
+                </div>
+            </div>
+
+            <div class="lesson-content" id="arrays">
+                <h3>📌 Massivlar (Arrays)</h3>
+                <p>Massiv - bir xil turdagi bir nechta qiymatlarni saqlash uchun ishlatiladigan ma'lumot tuzilmasi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Massiv e'loni:</div>
+                    <pre><code><span class="comment">// Bir o'lchovli massiv</span>
+<span class="keyword">int</span> sonlar[<span class="number">5</span>] = {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>};
+
+<span class="comment">// Massiv elementlarini chiqarish</span>
+<span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">0</span>; i<<span class="number">5</span>; i++) {
+    cout << sonlar[i] << endl;
+}
+
+<span class="comment">// String massivi</span>
+<span class="keyword">string</span> ismlar[<span class="number">3</span>] = {<span class="string">"Ali"</span>, <span class="string">"Vali"</span>, <span class="string">"Hasan"</span>};</code></pre>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Ikki o'lchovli massiv (matritsa):</div>
+                    <pre><code><span class="keyword">int</span> matrix[<span class="number">2</span>][<span class="number">3</span>] = {
+    {<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>},
+    {<span class="number">4</span>, <span class="number">5</span>, <span class="number">6</span>}
+};
+
+<span class="comment">// Matritsa elementlarini chiqarish</span>
+<span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">0</span>; i<<span class="number">2</span>; i++) {
+    <span class="keyword">for</span>(<span class="keyword">int</span> j=<span class="number">0</span>; j<<span class="number">3</span>; j++) {
+        cout << matrix[i][j] << <span class="string">" "</span>;
+    }
+    cout << endl;
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 10. Strings -->
+            <div class="lesson-content" id="strings">
+                <h3>📌 Stringlar (Matnlar)</h3>
+                <p>C++ da matnlar bilan ishlash uchun <code>string</code> turi ishlatiladi. String - bu belgilar ketma-ketligi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">String bilan ishlash:</div>
+                    <pre><code><span class="comment">// String e'lon qilish</span>
+<span class="keyword">string</span> ism = <span class="string">"Ali"</span>;
+<span class="keyword">string</span> familiya = <span class="string">"Karimov"</span>;
+
+<span class="comment">// Stringlarni birlashtirish (concatenation)</span>
+<span class="keyword">string</span> toliq = ism + <span class="string">" "</span> + familiya;
+cout << toliq << endl;  <span class="comment">// Ali Karimov</span>
+
+<span class="comment">// String uzunligini olish</span>
+cout << <span class="string">"Uzunlik: "</span> << ism.length() << endl;  <span class="comment">// 3</span>
+
+<span class="comment">// Stringdan belgi olish</span>
+cout << ism[<span class="number">0</span>] << endl;  <span class="comment">// A</span></code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">String methodlari:</div>
+                    <pre><code><span class="keyword">string</span> matn = <span class="string">"Salom, Dunyo!"</span>;
+
+<span class="comment">// Substring olish - bir qismini ajratib olish</span>
+cout << matn.substr(<span class="number">0</span>, <span class="number">5</span>) << endl;  <span class="comment">// Salom</span>
+
+<span class="comment">// Belgi qidirish</span>
+cout << matn.find(<span class="string">"Dunyo"</span>) << endl;  <span class="comment">// 7</span>
+
+<span class="comment">// Katta harfga aylantirish</span>
+<span class="keyword">string</span> katta = <span class="string">"hello"</span>;
+transform(katta.begin(), katta.end(), katta.begin(), ::toupper);
+cout << katta << endl;  <span class="comment">// HELLO</span></code></pre>
+                </div>
+            </div>
+
+            <!-- 11. Pointers (already exists) -->
+            <div class="lesson-content" id="pointers">
+                <h3>📌 Ko'rsatkichlar (Pointers)</h3>
+                <p>Ko'rsatkich - bu boshqa o'zgaruvchining xotira manzilini saqlaydi. C++ da xotira bilan to'g'ridan-to'g'ri ishlash imkonini beradi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Ko'rsatkichlar misoli:</div>
+                    <pre><code><span class="keyword">int</span> a = <span class="number">10</span>;
+<span class="keyword">int</span> *ptr;           <span class="comment">// Ko'rsatkich e'loni</span>
+ptr = &a;              <span class="comment">// a ning manzilini olish</span>
+
+cout << <span class="string">"a qiymati: "</span> << a << endl;
+cout << <span class="string">"ptr manzili: "</span> << ptr << endl;
+cout << <span class="string">"*ptr qiymati: "</span> << *ptr << endl;
+
+<span class="comment">// Xotiraga yangi qiymat yozish</span>
+*ptr = <span class="number">20</span>;
+cout << <span class="string">"a yangi qiymati: "</span> << a << endl;</code></pre>
+                </div>
+                
+                <div class="info-box">
+                    <strong>💡 Muhim tushunchalar:</strong>
+                    <ul>
+                        <li><code>&</code> - o'zgaruvchi manzilini olish</li>
+                        <li><code>*</code> - ko'rsatkich orqali qiymatga kirish</li>
+                        <li><code>new</code> - xotira ajratish</li>
+                        <li><code>delete</code> - xotira bo'shatish</li>
+                    </ul>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Dinamik xotira:</div>
+                    <pre><code><span class="comment">// Yang i xotira ajratish</span>
+<span class="keyword">int</span> *arr = <span class="keyword">new</span> <span class="keyword">int</span>[<span class="number">5</span>];
+
+<span class="comment">// Foydalanish</span>
+arr[<span class="number">0</span>] = <span class="number">10</span>;
+arr[<span class="number">1</span>] = <span class="number">20</span>;
+
+<span class="comment">// Xotira bo'shatish</span>
+<span class="keyword">delete</span>[] arr;</code></pre>
+                </div>
+            </div>
+
+            <!-- 12. References -->
+            <div class="lesson-content" id="references">
+                <h3>📌 Havolalar (References)</h3>
+                <p>Havola (reference) - bu o'zgaruvchining alternativ nomi. U asl o'zgaruvchi bilan bir xil xotira manzilini ko'rsatadi.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Pointerdan farqi:</strong> Pointer adresni ko'rsatadi, lekin havola bevosita o'zgaruvchiga ishora qiladi. Havolalar doim boshlang'ich qiymatga ega bo'lishi kerak.
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Havolalar misoli:</div>
+                    <pre><code><span class="keyword">int</span> a = <span class="number">10</span>;
+<span class="comment">// ref - a ning alternativ nomi</span>
+<span class="keyword">int</span> &ref = a;
+
+<span class="comment">// ref ni o'zgartirish, a ham o'zgaradi</span>
+ref = <span class="number">20</span>;
+cout << <span class="string">"a = "</span> << a << endl;  <span class="comment">// 20</span>
+cout << <span class="string">"ref = "</span> << ref << endl;  <span class="comment">// 20</span>
+
+<span class="comment">// ref o'zgartirish, a ham o'zgaradi</span>
+a = <span class="number">30</span>;
+cout << <span class="string">"ref = "</span> << ref << endl;  <span class="comment">// 30</span></code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Funksiyada havola ishlatish:</div>
+                    <pre><code><span class="comment">// Havola orqali qiymatni o'zgartirish</span>
+<span class="keyword">void</span> <span class="function">almashtir</span>(<span class="keyword">int</span> &a, <span class="keyword">int</span> &b) {
+    <span class="keyword">int</span> temp = a;
+    a = b;
+    b = temp;
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="keyword">int</span> x = <span class="number">5</span>, y = <span class="number">10</span>;
+    <span class="function">almashtir</span>(x, y);
+    cout << <span class="string">"x = "</span> << x << <span class="string">", y = "</span> << y << endl;
+    <span class="comment">// x = 10, y = 5</span>
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 13. Structures -->
+            <div class="lesson-content" id="structures">
+                <h3>📌 Strukturalar (Structures)</h3>
+                <p>Struct - bu turli xil ma'lumot turlarini bitta nom ostida guruhlash imkonini beradigan ma'lumot tuzilmasi. Klasslardan farqli o'laroq, struktura default holda public.</p>
+
+                <div class="code-block">
+                    <div class="code-title">Struktura yaratish:</div>
+                    <pre><code><span class="comment">// Talaba strukturasini e'lon qilish</span>
+<span class="keyword">struct</span> <span class="class-name">Talaba</span> {
+    <span class="keyword">string</span> ism;      <span class="comment">// talaba ismi</span>
+    <span class="keyword">string</span> familiya; <span class="comment">// talaba familiyasi</span>
+    <span class="keyword">int</span> yosh;        <span class="comment">// talaba yoshi</span>
+    <span class="keyword">float</span> baho;      <span class="comment">// o'rtacha baho</span>
+};
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// Struktura obyektini yaratish</span>
+    <span class="class-name">Talaba</span> talaba1;
+    
+    <span class="comment">// Maydonlarga qiymat berish</span>
+    talaba1.ism = <span class="string">"Ali"</span>;
+    talaba1.familiya = <span class="string">"Karimov"</span>;
+    talaba1.yosh = <span class="number">20</span>;
+    talaba1.baho = <span class="number">4.5</span>;
+    
+    <span class="comment">// Natijani chiqarish</span>
+    cout << talaba1.ism << <span class="string">" "</span> << talaba1.familiya << endl;
+}</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Initsializatsiya bilan struktura:</div>
+                    <pre><code><span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// Struktura ni boshlang'ich qiymatlar bilan yaratish</span>
+    <span class="class-name">Talaba</span> talaba2 = {
+        <span class="string">"Vali"</span>,
+        <span class="string">"Ahmedov"</span>,
+        <span class="number">19</span>,
+        <span class="number">4.2</span>
+    };
+    
+    <span class="comment">// Barcha ma'lumotlarni chiqarish</span>
+    cout << <span class="string">"Ism: "</span> << talaba2.ism << endl;
+    cout << <span class="string">"Yosh: "</span> << talaba2.yosh << endl;
+    cout << <span class="string">"Baho: "</span> << talaba2.baho << endl;
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 14. OOP (already exists) -->
+            <div class="lesson-content" id="oop">
+                <h3>📌 Obyektga yo'naltirilgan dasturlash (OOP)</h3>
+                <p>OOP - dasturlash paradigmasi bo'lib, unda ma'lumotlar va funksiyalar bir joyda - klasslarda - guruhlanadi.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Class yaratish:</div>
+                    <pre><code><span class="comment">// Klass e'loni</span>
+<span class="keyword">class</span> <span class="class-name">Talaba</span> {
+<span class="keyword">private</span>:
+    <span class="keyword">string</span> ism;
+    <span class="keyword">int</span> yosh;
+<span class="keyword">public</span>:
+    <span class="comment">// Konstruktor</span>
+    <span class="class-name">Talaba</span>(<span class="keyword">string</span> n, <span class="keyword">int</span> y) {
+        ism = n;
+        yosh = y;
+    }
+    
+    <span class="comment">// Metod</span>
+    <span class="keyword">void</span> <span class="function">ko'rsat</span>() {
+        cout << <span class="string">"Ism: "</span> << ism << endl;
+        cout << <span class="string">"Yosh: "</span> << yosh << endl;
+    }
+};
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="class-name">Talaba</span> t(<span class="string">"Ali"</span>, <span class="number">20</span>);
+    t.<span class="function">ko'rsat</span>();
+}</code></pre>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">Vorislik (Inheritance):</div>
+                    <pre><code><span class="keyword">class</span> <span class="class-name">Ota</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">string</span> familiya;
+    <span class="keyword">void</span> <span class="function">salom</span>() {
+        cout << <span class="string">"Salom!"</span> << endl;
+    }
+};
+
+<span class="keyword">class</span> <span class="class-name">O'g'il</span> : <span class="keyword">public</span> <span class="class-name">Ota</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">void</span> <span class="function">hayr</span>() {
+        cout << <span class="string">"Hayr!"</span> << endl;
+    }
+};
+            </div>
+
+            <!-- 15. Constructors -->
+            <div class="lesson-content" id="constructors">
+                <h3>📌 Konstruktorlar va Destruktorlar</h3>
+                <p>Konstruktor - bu klass obyektini yaratishda avtomatik chaqiriladigan maxsus funksiya. Destruktor - obyekt yo'q qilinishda chaqiriladi.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Konstruktor xususiyatlari:</strong>
+                    <ul>
+                        <li>Klass bilan bir xil nomga ega</li>
+                        <li>Qiymat qaytarmaydi (return type yo'q)</li>
+                        <li>Obekt yaratilganda avtomatik ishga tushadi</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Turli xil konstruktorlar:</div>
+                    <pre><code><span class="keyword">class</span> <span class="class-name">Talaba</span> {
+<span class="keyword">private</span>:
+    <span class="keyword">string</span> ism;
+    <span class="keyword">int</span> yosh;
+<span class="keyword">public</span>:
+    <span class="comment">// Parametrsiz konstruktor (default)</span>
+    <span class="class-name">Talaba</span>() {
+        ism = <span class="string">"Noma'lum"</span>;
+        yosh = <span class="number">0</span>;
+    }
+    
+    <span class="comment">// Parametrli konstruktor</span>
+    <span class="class-name">Talaba</span>(<span class="keyword">string</span> n, <span class="keyword">int</span> y) {
+        ism = n;
+        yosh = y;
+    }
+    
+    <span class="comment">// Destruktor ~ belgisi bilan</span>
+    <span class="keyword">~Talaba</span>() {
+        cout << <span class="string">"Obekt yo'q qilindi"</span> << endl;
+    }
+};</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Initializer list bilan konstruktor:</div>
+                    <pre><code><span class="comment">//Initializer list ishlatish</span>
+<span class="class-name">Talaba</span>(<span class="keyword">string</span> n, <span class="keyword">int</span> y) : ism(n), yosh(y) {
+    <span class="comment">// Bu usul tezroq va to'liqroq</span>
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="class-name">Talaba</span> t1;                    <span class="comment">// Parametrsiz</span>
+    <span class="class-name">Talaba</span> t2(<span class="string">"Ali"</span>, <span class="number">20</span>);  <span class="comment">// Parametrli</span>
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 16. Inheritance -->
+            <div class="lesson-content" id="inheritance">
+                <h3>📌 Vorislik (Inheritance)</h3>
+                <p>Vorislik - bu mavjud klassdan yangi klass yaratish imkoniyati. Bu kodni qayta ishlatish va merosxo'rlik tizimini yaratishda foydali.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Vorislik turlari:</strong>
+                    <ul>
+                        <li><code>public</code> - barcha public memberlar meros bo'ladi</li>
+                        <li><code>protected</code> - protected memberlar meros bo'ladi</li>
+                        <li><code>private</code> - faqat protected memberlar meros bo'ladi</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Vorislik misoli:</div>
+                    <pre><code><span class="comment">// Asosiy klass (parent/base class)</span>
+<span class="keyword">class</span> <span class="class-name">Hayvon</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">string</span> ism;
+    <span class="keyword">int</span> yosh;
+    
+    <span class="keyword">void</span> <span class="function">ovoz</span>() {
+        cout << <span class="string">"Hayvon ovozi"</span> << endl;
+    }
+};
+
+<span class="comment">// Hosilaviy klass (child/derived class)</span>
+<span class="keyword">class</span> <span class="class-name">It</span> : <span class="keyword">public</span> <span class="class-name">Hayvon</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">void</span> <span class="function">voval</span>() {
+        <span class="function">ovoz</span>();    <span class="comment">// Asosiy klass methodi</span>
+        cout << <span class="string">"Vov-vov!"</span> << endl;
+    }
+};</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Ko'p darajali vorislik:</div>
+                    <pre><code><span class="comment">// Ota klass</span>
+<span class="keyword">class</span> <span class="class-name">Ota</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">string</span> familiya = <span class="string">"Karimov"</span>;
+};
+
+<span class="comment">// O'g'il klass - Otadan meros oladi</span>
+<span class="keyword">class</span> <span class="class-name">Ogil</span> : <span class="keyword">public</span> <span class="class-name">Ota</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">string</span> ism = <span class="string">"Ali"</span>;
+};
+
+<span class="comment">// Necha klass - O'gildan meros oladi</span>
+<span class="keyword">class</span> <span class="class-name">Nebo</span> : <span class="keyword">public</span> <span class="class-name">Ogil</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">int</span> yosh = <span class="number">5</span>;
+};</code></pre>
+                </div>
+            </div>
+
+            <!-- 17. Polymorphism -->
+            <div class="lesson-content" id="polymorphism">
+                <h3>📌 Polimorfizm</h3>
+                <p>Polimorfizm - bu bir xil interfeys orqali turli xil formalarda ishlash imkoniyati. C++ da bu virtual funksiyalar yordamida amalga oshiriladi.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Polimorfizm turlari:</strong>
+                    <ul>
+                        <li><strong>Compile-time (static)</strong> - Function overloading</li>
+                        <li><strong>Runtime (dynamic)</strong> - Virtual funksiyalar</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Virtual funksiya misoli:</div>
+                    <pre><code><span class="comment">// Asosiy klass - virtual funksiya bilan</span>
+<span class="keyword">class</span> <span class="class-name">Shakl</span> {
+<span class="keyword">public</span>:
+    <span class="comment">// virtual - derived classda qayta yozilishi mumkin</span>
+    <span class="keyword">virtual</span> <span class="keyword">void</span> <span class="function">chiz</span>() {
+        cout << <span class="string">"Shakl chizish"</span> << endl;
+    }
+};
+
+<span class="comment">// Doira klassi</span>
+<span class="keyword">class</span> <span class="class-name">Doira</span> : <span class="keyword">public</span> <span class="class-name">Shakl</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">void</span> <span class="function">chiz</span>() <span class="keyword">override</span> {
+        cout << <span class="string">"Doira chizish"</span> << endl;
+    }
+};
+
+<span class="comment">// Kvadrat klassi</span>
+<span class="keyword">class</span> <span class="class-name">Kvadrat</span> : <span class="keyword">public</span> <span class="class-name">Shakl</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">void</span> <span class="function">chiz</span>() <span class="keyword">override</span> {
+        cout << <span class="string">"Kvadrat chizish"</span> << endl;
+    }
+};</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Polimorfizmdan foydalanish:</div>
+                    <pre><code><span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// Pointer orqali turli obyektlarni chaqirish</span>
+    <span class="class-name">Shakl</span> *s1 = <span class="keyword">new</span> <span class="class-name">Doira</span>();
+    <span class="class-name">Shakl</span> *s2 = <span class="keyword">new</span> <span class="class-name">Kvadrat</span>();
+    
+    s1-><span class="function">chiz</span>();  <span class="comment">// Doira chizish</span>
+    s2-><span class="function">chiz</span>();  <span class="comment">// Kvadrat chizish</span>
+    
+    <span class="comment">// Havola orqali ham ishlatish mumkin</span>
+    <span class="class-name">Doira</span> d;
+    <span class="class-name">Shakl</span> &s3 = d;
+    s3.<span class="function">chiz</span>();  <span class="comment">// Doira chizish</span>
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="lesson-content" id="stl">
+                <h3>📌 STL (Standard Template Library)</h3>
+                <p>STL - bu C++ standart kutubxonasi bo'lib, unda tayyor konteynerlar, algoritmlar va funksiyalar mavjud.</p>
+                
+                <div class="stl-grid">
+                    <div class="stl-card">
+                        <h4>📦 Vector</h4>
+                        <p>Dinamik massiv</p>
+                        <pre><code><span class="class-name">vector</span><<span class="keyword">int</span>> v;
+v.push_back(<span class="number">10</span>);
+v.push_back(<span class="number">20</span>);</code></pre>
+                    </div>
+                    <div class="stl-card">
+                        <h4>📋 List</h4>
+                        <p>Ikkil tomonli ro'yxat</p>
+                        <pre><code><span class="class-name">list</span><<span class="keyword">int</span>> l;
+l.push_back(<span class="number">1</span>);
+l.push_front(<span class="number">0</span>);</code></pre>
+                    </div>
+                    <div class="stl-card">
+                        <h4>🔑 Map</h4>
+                        <p>Lug'at (key-value)</p>
+                        <pre><code><span class="class-name">map</span><<span class="keyword">string</span>, <span class="keyword">int</span>> m;
+m[<span class="string">"olma"</span>] = <span class="number">5</span>;</code></pre>
+                    </div>
+                    <div class="stl-card">
+                        <h4>🎯 Set</h4>
+                        <p>Takrorlanmaydigan elementlar</p>
+                        <pre><code><span class="class-name">set</span><<span class="keyword">int</span>> s;
+s.insert(<span class="number">5</span>);
+s.insert(<span class="number">10</span>);</code></pre>
+                    </div>
+                </div>
+                
+                <div class="code-block">
+                    <div class="code-title">STL algoritmlar:</div>
+                    <pre><code><span class="class-name">vector</span><<span class="keyword">int</span>> v = {<span class="number">5</span>, <span class="number">2</span>, <span class="number">8</span>, <span class="number">1</span>};
+
+<span class="comment">// Saralash</span>
+<span class="function">sort</span>(v.begin(), v.end());
+
+<span class="comment">// Qidirish</span>
+<span class="keyword">auto</span> it = <span class="function">find</span>(v.begin(), v.end(), <span class="number">8</span>);
+
+<span class="comment">// Minimum va maksimum</span>
+<span class="keyword">int</span> min = *<span class="function">min_element</span>(v.begin(), v.end());
+<span class="keyword">int</span> max = *<span class="function">max_element</span>(v.begin(), v.end());</code></pre>
+                </div>
+            </div>
+
+            <!-- 19. File Handling -->
+            <div class="lesson-content" id="files">
+                <h3>📌 Fayl boshqaruvi (File I/O)</h3>
+                <p>C++ da fayllar bilan ishlash uchun <code>fstream</code> kutubxonasi ishlatiladi. Biz fayllarni o'qish va yozish imkoniyatlariga ega bo'lamiz.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Fayl turlari:</strong>
+                    <ul>
+                        <li><code>ifstream</code> - fayldan o'qish uchun</li>
+                        <li><code>ofstream</code> - faylga yozish uchun</li>
+                        <li><code>fstream</code> - o'qish va yozish uchun</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Faylga yozish:</div>
+                    <pre><code><span class="comment">// fstream kutubxonasini qo'shish</span>
+<span class="comment">#include &lt;fstream&gt;</span>
+<span class="keyword">using</span> <span class="keyword">namespace</span> std;
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// ofstream yordamida fayl ochish</span>
+    <span class="class-name">ofstream</span> myFile(<span class="string">"malumot.txt"</span>);
+    
+    <span class="comment">// faylga matn yozish</span>
+    myFile << <span class="string">"Salom, bu mening birinchi faylim!"</span> << endl;
+    myFile << <span class="string">"Int: "</span> << <span class="number">42</span> << endl;
+    myFile << <span class="string">"Float: "</span> << <span class="number">3.14</span> << endl;
+    
+    <span class="comment">// faylni yopish</span>
+    myFile.close();
+    
+    cout << <span class="string">"Fayl muvaffaqiyatli yozildi!"</span> << endl;
+    <span class="keyword">return</span> <span class="number">0</span>;
+}</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Fayldan o'qish:</div>
+                    <pre><code><span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// ifstream yordamida fayl ochish</span>
+    <span class="class-name">ifstream</span> myFile(<span class="string">"malumot.txt"</span>);
+    
+    <span class="keyword">string</span> matn;
+    <span class="comment">// fayldan qatorlab o'qish</span>
+    <span class="keyword">while</span>(getline(myFile, matn)) {
+        cout << matn << endl;
+    }
+    
+    myFile.close();
+    <span class="keyword">return</span> <span class="number">0</span>;
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 20. Templates -->
+            <div class="lesson-content" id="templates">
+                <h3>📌 Shablonlar (Templates)</h3>
+                <p>Shablonlar - bu turli ma'lumot turlari bilan ishlaydigan umumiy kod yozish imkonini beradi. Bir xil mantiqni turli turlar uchun qayta yozmasdan ishlatish mumkin.</p>
+                
+                <div class="code-block">
+                    <div class="code-title">Template funksiya:</div>
+                    <pre><code><span class="comment">// Template funksiya e'loni</span>
+<span class="comment">// T - har qanday ma'lumot turi o'rniga ishlatiladi</span>
+<span class="keyword">template</span><<span class="keyword">typename</span> T>
+T <span class="function">katta</span>(T a, T b) {
+    <span class="keyword">return</span> (a > b) ? a : b;
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="comment">// int turi bilan ishlatish</span>
+    cout << <span class="function">katta</span>(<span class="number">5</span>, <span class="number">10</span>) << endl;    <span class="comment">// 10</span>
+    
+    <span class="comment">// double turi bilan ishlatish</span>
+    cout << <span class="function">katta</span>(<span class="number">3.5</span>, <span class="number">2.1</span>) << endl;  <span class="comment">// 3.5</span>
+    
+    <span class="comment">// char turi bilan ishlatish</span>
+    cout << <span class="function">katta</span>(<span class="string">'A'</span>, <span class="string">'Z'</span>) << endl;  <span class="comment">// Z</span>
+    <span class="keyword">return</span> <span class="number">0</span>;
+}</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Template klass:</div>
+                    <pre><code><span class="comment">// Template klass</span>
+<span class="keyword">template</span><<span class="keyword">typename</span> T>
+<span class="keyword">class</span> <span class="class-name">Quti</span> {
+<span class="keyword">private</span>:
+    T <span class="keyword">value</span>;
+<span class="keyword">public</span>:
+    <span class="class-name">Quti</span>(T v) : <span class="keyword">value</span>(v) {}
+    T <span class="function">getValue</span>() { <span class="keyword">return</span> <span class="keyword">value</span>; }
+};
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="class-name">Quti</span><<span class="keyword">int</span>> intQuti(<span class="number">100</span>);
+    <span class="class-name">Quti</span><<span class="keyword">string</span>> strQuti(<span class="string">"Salom"</span>);
+    
+    cout << intQuti.getValue() << endl;  <span class="comment">// 100</span>
+    cout << strQuti.getValue() << endl;  <span class="comment">// Salom</span>
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 21. Exception Handling -->
+            <div class="lesson-content" id="exceptions">
+                <h3>📌 Xatolar bilan ishlash (Exception Handling)</h3>
+                <p>Exception handling - bu dastur xatolarini boshqarish usuli. Xatolar yuz berganda dastur to'xtab qolmasdan, muammoni hal qilish imkonini beradi.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Asosiy tushunchalar:</strong>
+                    <ul>
+                        <li><code>try</code> - xato ro'y berishi mumkin bo'lgan kod</li>
+                        <li><code>catch</code> - xatoni tutib olish va qayta ishlash</li>
+                        <li><code>throw</code> - xato haqida signal berish</li>
+                    </ul>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Exception misoli:</div>
+                    <pre><code><span class="keyword">int</span> <span class="function">bo'lish</span>(<span class="keyword">int</span> a, <span class="keyword">int</span> b) {
+    <span class="keyword">if</span> (b == <span class="number">0</span>) {
+        <span class="comment">// throw - xato haqida signal berish</span>
+        <span class="keyword">throw</span> <span class="string">"Nolga bo'lish mumkin emas!"</span>;
+    }
+    <span class="keyword">return</span> a / b;
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="keyword">try</span> {
+        <span class="keyword">int</span> natija = <span class="function">bo'lish</span>(<span class="number">10</span>, <span class="number">0</span>);
+        cout << natija << endl;
+    }
+    <span class="keyword">catch</span> (<span class="keyword">const</span> <span class="keyword">char</span>* xato) {
+        <span class="comment">// Xatoni tutib olish va chiqarish</span>
+        cout << <span class="string">"Xato: "</span> << xato << endl;
+    }
+    <span class="keyword">return</span> <span class="number">0</span>;
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- 22. Recursion -->
+            <div class="lesson-content" id="recursion">
+                <h3>📌 Rekursiya</h3>
+                <p>Rekursiya - bu funksiya o'zini o'zi chaqirishidir. Bu murakkab muammolarni sodda qismlarga bo'lishda juda foydali.</p>
+                
+                <div class="info-box">
+                    <strong>💡 Muhim:</strong> Har bir rekursiv funksiyada shart tugashi (base case) bo'lishi kerak, aks holda dastur cheksiz davom etadi.
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Faktorial hisoblash:</div>
+                    <pre><code><span class="comment">// Rekursiv faktorial funksiyasi</span>
+<span class="keyword">int</span> <span class="function">faktorial</span>(<span class="keyword">int</span> n) {
+    <span class="comment">// Base case: 0! = 1</span>
+    <span class="keyword">if</span> (n <= <span class="number">1</span>) {
+        <span class="keyword">return</span> <span class="number">1</span>;
+    }
+    <span class="comment">// Recursive case: n! = n * (n-1)!</span>
+    <span class="keyword">return</span> n * <span class="function">faktorial</span>(n - <span class="number">1</span>);
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    cout << <span class="string">"5! = "</span> << <span class="function">faktorial</span>(<span class="number">5</span>) << endl;  <span class="comment">// 120</span>
+    cout << <span class="string">"3! = "</span> << <span class="function">faktorial</span>(<span class="number">3</span>) << endl;  <span class="comment">// 6</span>
+}</code></pre>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-title">Fibonachi sonlari:</div>
+                    <pre><code><span class="comment">// Rekursiv Fibonachi funksiyasi</span>
+<span class="keyword">int</span> <span class="function">fibonachi</span>(<span class="keyword">int</span> n) {
+    <span class="comment">// Base cases</span>
+    <span class="keyword">if</span> (n == <span class="number">0</span>) <span class="keyword">return</span> <span class="number">0</span>;
+    <span class="keyword">if</span> (n == <span class="number">1</span>) <span class="keyword">return</span> <span class="number">1</span>;
+    
+    <span class="comment">// Recursive case</span>
+    <span class="keyword">return</span> <span class="function">fibonachi</span>(n - <span class="number">1</span>) + <span class="function">fibonachi</span>(n - <span class="number">2</span>);
+}
+
+<span class="keyword">int</span> <span class="function">main</span>() {
+    <span class="keyword">for</span> (<span class="keyword">int</span> i = <span class="number">0</span>; i <<span class="number">10</span>; i++) {
+        cout << <span class="function">fibonachi</span>(i) << <span class="string">" "</span>;
+    }
+    <span class="comment">// 0 1 1 2 3 5 8 13 21 34</span>
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code Examples Section -->
+        <section id="examples" class="examples-section">
+            <div class="section-header">
+                <h2>💻 C++ Kodlar</h2>
+                <p>Turli xil real misollar</p>
+            </div>
+            
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>🧮 Oddiy kalkulyator</span>
+                    </div>
+                    <pre><code><span class="keyword">int</span> a, b;
+char op;
+cout << <span class="string">"Son kiriting: "</span>;
+cin >> a >> op >> b;
+
+<span class="keyword">if</span> (op == '+') cout << a + b;
+<span class="keyword">else if</span> (op == '-') cout << a - b;
+<span class="keyword">else if</span> (op == '*') cout << a * b;
+<span class="keyword">else if</span> (op == '/') cout << a / b;</code></pre>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>🔢 Fibonachi sonlari</span>
+                    </div>
+                    <pre><code><span class="keyword">int</span> n = <span class="number">10</span>, a=<span class="number">0</span>, b=<span class="number">1</span>;
+<span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">0</span>; i<n; i++) {
+    cout << a << <span class="string">" "</span>;
+    <span class="keyword">int</span> next = a + b;
+    a = b;
+    b = next;
+}</code></pre>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>🔍 Linear qidiruv</span>
+                    </div>
+                    <pre><code><span class="keyword">int</span> <span class="function">qidir</span>(<span class="keyword">int</span> arr[], <span class="keyword">int</span> n, <span class="keyword">int</span> x) {
+    <span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">0</span>; i<n; i++) {
+        <span class="keyword">if</span>(arr[i] == x) <span class="keyword">return</span> i;
+    }
+    <span class="keyword">return</span> -<span class="number">1</span>;
+}</code></pre>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>📊 Bubble Sort</span>
+                    </div>
+                    <pre><code><span class="keyword">for</span>(<span class="keyword">int</span> i=<span class="number">0</span>; i<n-<span class="number">1</span>; i++) {
+    <span class="keyword">for</span>(<span class="keyword">int</span> j=<span class="number">0</span>; j<n-i-<span class="number">1</span>; j++) {
+        <span class="keyword">if</span>(arr[j] > arr[j+<span class="number">1</span>]) {
+            swap(arr[j], arr[j+<span class="number">1</span>]);
+        }
+    }
+}</code></pre>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>👤 Student klass</span>
+                    </div>
+                    <pre><code><span class="keyword">class</span> <span class="class-name">Student</span> {
+<span class="keyword">public</span>:
+    <span class="keyword">string</span> name;
+    <span class="keyword">int</span> grade;
+    <span class="class-name">Student</span>(<span class="keyword">string</span> n, <span class="keyword">int</span> g) 
+        : name(n), grade(g) {}
+};</code></pre>
+                </div>
+
+                <div class="example-card">
+                    <div class="example-header">
+                        <span>📚 Stack (LIFO)</span>
+                    </div>
+                    <pre><code><span class="class-name">stack</span><<span class="keyword">int</span>> s;
+s.push(<span class="number">10</span>);
+s.push(<span class="number">20</span>);
+cout << s.top(); <span class="comment">// 20</span>
+s.pop();</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section id="practice" class="practice-section">
+            <div class="section-header">
+                <h2>✏️ Mashqlar va topshiriqlar</h2>
+                <p>O'z bilimlaringizni sinab ko'ring</p>
+            </div>
+
+            <div class="practice-levels">
+                <div class="level-card beginner">
+                    <div class="level-header">
+                        <span class="level-badge">Boshlang'ich</span>
+                        <h3>1-bosqich</h3>
+                    </div>
+                    <ul class="tasks-list">
+                        <li>💡 Ikki sonni yig'indisini hisoblang</li>
+                        <li>💡 Foydalanuvchidan ismini so'rang va salomlang</li>
+                        <li>💡 To'rtta amallar kalkulyator yarating</li>
+                        <li>💡 Toq yoki juft sonni aniqlang</li>
+                        <li>💡 1 dan 10 gacha sonlarni chiqaring</li>
+                    </ul>
+                </div>
+
+                <div class="level-card intermediate">
+                    <div class="level-header">
+                        <span class="level-badge">O'rta</span>
+                        <h3>2-bosqich</h3>
+                    </div>
+                    <ul class="tasks-list">
+                        <li>💡 Massivdagi eng katta sonni toping</li>
+                        <li>💡 Fibonachi ketma-ketligini chiqaring</li>
+                        <li>💡 Factorial hisoblang</li>
+                        <li>💡 Palindrom so'zni tekshiring</li>
+                        <li>💡 Bubble Sort ni amalga oshiring</li>
+                    </ul>
+                </div>
+
+                <div class="level-card advanced">
+                    <div class="level-header">
+                        <span class="level-badge">Ilg'or</span>
+                        <h3>3-bosqich</h3>
+                    </div>
+                    <ul class="tasks-list">
+                        <li>💡 Linked List yarating va boshqaring</li>
+                        <li>💡 Binary Search algoritmi</li>
+                        <li>💡 OOP da Bank hisobini yarating</li>
+                        <li>💡 Template funksiya yozing</li>
+                        <li>💡 STL da vector va map ishlatish</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="quiz-section">
+            <div class="section-header">
+                <h2>❓ Test va Nazariy savollar</h2>
+                <p>O'z bilimlaringizni tekshiring!</p>
+            </div>
+
+            <div class="quiz-container">
+                <div class="quiz-question" data-question="1">
+                    <p class="quiz-text">1. C++ da o'zgaruvchi e'loni uchun qaysi kalit so'z ishlatiladi?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q1" value="a"> <span>var</span></label>
+                        <label><input type="radio" name="q1" value="b"> <span>int</span></label>
+                        <label><input type="radio" name="q1" value="c"> <span>let</span></label>
+                        <label><input type="radio" name="q1" value="d"> <span>define</span></label>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="2">
+                    <p class="quiz-text">2. Console ga chiqarish uchun qaysi ob'ekt ishlatiladi?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q2" value="a"> <span>print()</span></label>
+                        <label><input type="radio" name="q2" value="b"> <span>cout</span></label>
+                        <label><input type="radio" name="q2" value="c"> <span>echo</span></label>
+                        <label><input type="radio" name="q2" value="d"> <span>printf</span></label>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="3">
+                    <p class="quiz-text">3. For sikli necha qismdan iborat?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q3" value="a"> <span>1</span></label>
+                        <label><input type="radio" name="q3" value="b"> <span>2</span></label>
+                        <label><input type="radio" name="q3" value="c"> <span>3</span></label>
+                        <label><input type="radio" name="q3" value="d"> <span>4</span></label>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="4">
+                    <p class="quiz-text">4. Pointer (ko'rsatkich) nima?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q4" value="a"> <span>Matn turi</span></label>
+                        <label><input type="radio" name="q4" value="b"> <span>Boshqa o'zgaruvchi manzili</span></label>
+                        <label><input type="radio" name="q4" value="c"> <span>Funksiya nomi</span></label>
+                        <label><input type="radio" name="q4" value="d"> <span>Son turi</span></label>
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-question="5">
+                    <p class="quiz-text">5. STL da dinamik massiv uchun qaysi konteyner ishlatiladi?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q5" value="a"> <span>list</span></label>
+                        <label><input type="radio" name="q5" value="b"> <span>stack</span></label>
+                        <label><input type="radio" name="q5" value="c"> <span>vector</span></label>
+                        <label><input type="radio" name="q5" value="d"> <span>queue</span></label>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" onclick="checkQuiz()">📝 Natijani ko'rish</button>
+                <div id="quiz-result"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-bg"></div>
+            <div class="section-header">
+                <h2>📞 Bog'lanish</h2>
+                <p>Biz bilan bog'laning va o'rganishni boshlang 🚀</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="tel:+998904126880" class="contact-card">
+                    <div class="card-icon">📱</div>
+                    <div class="card-content">
+                        <h3>Telefon</h3>
+                        <p>+998 90 412 6880</p>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </a>
+
+                <a href="https://t.me/Asilbek68_80" target="_blank" class="contact-card telegram">
+                    <div class="card-icon">📩</div>
+                    <div class="card-content">
+                        <h3>Telegram</h3>
+                        <p>@Asilbek68_80</p>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </a>
+
+                <a href="https://www.facebook.com/share/1DBur1pA7x/" target="_blank" class="contact-card facebook">
+                    <div class="card-icon">📘</div>
+                    <div class="card-content">
+                        <h3>Facebook</h3>
+                        <p>DCODE C++</p>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </a>
+
+                <a href="https://www.instagram.com/dcode.uz?igsh=MWtpcTM3ajRlczBpdw==" target="_blank" class="contact-card instagram">
+                    <div class="card-icon">📸</div>
+                    <div class="card-content">
+                        <h3>Instagram</h3>
+                        <p>@dcode.uz</p>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </a>
+            </div>
+
+            <div class="contact-form-container">
+                <h3>💬 Xabar yuborish</h3>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Xabaringizni yozing..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">📨 Yuborish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">⚡</span>
+                <span>DCODE C++</span>
+            </div>
+            <p>C++ dasturlash tilini o'rganish uchun bepul o'quv platformasi</p>
+            <div class="footer-links">
+                <a href="#home">Bosh sahifa</a>
+                <a href="#lessons">Darslar</a>
+                <a href="#practice">Mashqlar</a>
+            </div>
+            <p class="copyright">© 2026 DCODE C++. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js');
+      }
+    </script>
+</body>
+</html>
